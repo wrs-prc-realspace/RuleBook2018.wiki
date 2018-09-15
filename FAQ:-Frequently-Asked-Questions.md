@@ -1,4 +1,4 @@
-_Q: 5.1 Skill Test. For Skills test and Tide Up tasks (5.1 and 5.2), the rule states that number of know and unknown objects will be used. For known objects, it states the objects will be pre-announced. When will the objects be announced?_  
+**_Q: 5.1 Skill Test. For Skills test and Tide Up tasks (5.1 and 5.2), the rule states that number of know and unknown objects will be used. For known objects, it states the objects will be pre-announced. When will the objects be announced?_**  
 A: As stated in the updated rulebook under 3.2.2 Objects, "A set of samples of the known objects will be available for each team during the setup days for practice purpose".
 
 Q: Will the committee provide the dataset (object images and annotations) of the objects or just the names and the teams will have to prepare their own dataset?  
